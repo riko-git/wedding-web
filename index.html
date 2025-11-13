@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weding</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Sacramento&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+
+  <!-- SimpyCountDounw -->
+  <link rel="stylesheet" href="countdown/circle.css" />
+  <script src="countdown/simplyCountdown.umd.js"></script>
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- JUDUL START -->
+  <section id="hero"
+    class="hero w-100 h-100 p-3 mx-auto text-center d-flex justify-content-center align-items-center text-white">
+    <main>
+      <h2>THE WEDDING OF</h2>
+      <h5>- 26.10.25 -</h5>
+      <h4>Kepada Yth. <span>Bapak / Ibu / Saudara / (i)</span></h4>
+      <h1>Sofwan & Lia</h1>
+      <p>Akan melakukan resepsi pernikahan</p>
+      <div class="my-countdown simply-countdown-circle"></div>
+      <a href="#home" class="btn btn-lg mt-4" onclick="enableScroll()">Lihat Undangan</a>
+    </main>
+  </section>
+  <!-- JUDUL END -->
+  <!-- Navigator-Bar START-->
+  <nav class="navbar navbar-expand-md bg-body-transparent sticky-top mynavbar">
+    <div class="container">
+      <a class="navbar-brand" href="#">Wedding</a>
+      <button class="navbar-toggler botton-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+        aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Wedding</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="#home">Home</a>
+            <a class="nav-link" href="#info">Info</a>
+            <a class="nav-link" href="#story">Story</a>
+            <a class="nav-link" href="#galery">Galery</a>
+            <a class="nav-link" href="#rsvp">RSVP</a>
+            <a class="nav-link" href="#gifts">Gifts</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- Navigator-Bar END -->
+  <!-- HOME START -->
+  <section id="home" class="home">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 text-center">
+          <h2>Acara Pernikahan</h2>
+          <h3>
+            Diselenggarakan pada 28 Oktober 2025 di Kerawang, Jawa Barat
+          </h3>
+          <p>
+            Oleh karena itu, dengan segala hormat, kami bermaksud untuk
+            mengundang Bapak/Ibu, Saudara/i, untuk hadir pada acara pernikahan
+            kami.
+          </p>
+        </div>
+      </div>
+
+      <div class="row couple">
+        <div class="col-lg 6">
+          <div class="row">
+            <div class="col-8 text-end">
+              <h3>Muhammad Sofwan, S. Pd.</h3>
+              <p>Penjelasan</p>
+              <p>
+                Putra dari Bapak "Ahmad Rusyana"<br />
+                dan <br />
+                Ibu "Siti Nurbaya"
+              </p>
+            </div>
+            <div class="col-4">
+              <img src="img/lelaki.jpg" alt="Sofwan" class="img-responsive" />
+            </div>
+          </div>
+        </div>
+        <!-- Bootstrap Icons Heart -->
+        <span class="heart"><i class="bi bi-suit-heart-fill"></i></span>
+
+        <div class="col-lg 6">
+          <div class="row">
+            <div class="col-4">
+              <img src="img/wanita.jpg" alt="Sofwan" class="img-responsive" />
+            </div>
+            <div class="col-8">
+              <h3>Lia Nurlatifah Lutfiah, M. Pd.</h3>
+              <p>Penjelasan</p>
+              <p>
+                Putri dari Bapak "Bunyanul Husna"<br />
+                dan <br />
+                Ibu "Nelih Hayati"
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- HOME END -->
+  <!-- INFO START -->
+  <section id="info" class="info">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <h2>Informasi Acara</h2>
+          <p class="alamat">Alamat: Dusun Cibeureum RT 009/ RW 003 Desa Karangligar, Kecamatan Telukjambae Barat, Kabupaten Karawang.</p>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.531695657338!2d107.24690071018087!3d-6.325067993638014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e699d4818fc0f09%3A0xf084910af61fa557!2sRumah%20Decolasa!5e0!3m2!1sid!2sid!4v1762988866626!5m2!1sid!2sid" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <a href="https://maps.app.goo.gl/rNej47Gyz5Q3Vn9v5" target="_blank" class="btn btn-light btn-sm my-3">Klik untuk membuka maps</a>
+          <p class="description">
+            Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i, untuk menghadiri acara pernikahan kami:
+          </p>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-md-5 col-10">
+          <div class="card text-center text-bg-light mb-5">
+            <div class="card-header">Akad Nikah</div>
+            <div class="card-body">
+              <div class="row justify-content-center">
+                <div class="col-md-6">
+                  <i class="bi bi-clock d-block"></i>
+                  <span>08:00-23:30</span>
+                </div>
+                <div class="col-md-6">
+                  <i class="bi bi-calendar3 d-block"></i>
+                  <span>Rabu, 28 Oktober 2025</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-footer">
+              Saat acara akad diharapkan untuk kondusif menjaga kekhidmatan
+              dan kekhusyuan seluruh prosesi.
+            </div>
+          </div>
+        </div>
+        <div class="col-md-5 col-10">
+          <div class="card text-center text-bg-light">
+            <div class="card-header">Akad Nikah</div>
+            <div class="card-body">
+              <div class="row justify-content-center">
+                <div class="col-md-6">
+                  <i class="bi bi-clock d-block"></i>
+                  <span>08:00-23:30</span>
+                </div>
+                <div class="col-md-6">
+                  <i class="bi bi-calendar3 d-block"></i>
+                  <span>Rabu, 28 Oktober 2025</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-footer">
+              Saat acara akad diharapkan untuk kondusif menjaga kekhidmatan
+              dan kekhusyuan seluruh prosesi.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- INFO END -->
+  <!-- STORY START -->
+  <section id="story" class="story">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <span>Bagaimana Cinta Kami Bersemi</span>
+          <h2>Cerita Kami</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed sunt
+            hic cum ipsum facere nam tempore! Accusantium molestiae, harum
+            nostrum reprehenderit in, corrupti ipsum perspiciatis earum ipsa,
+            odit quam veniam.
+          </p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col">
+          <ul class="timeline">
+            <li>
+              <div class="timeline-image" style="background-image: url(img/lelaki.jpg)"></div>
+              <div class="timeline-panel">
+                <div class="timeline-heading">
+                  <h3>Pertama kali Bertemu</h3>
+                  <span>2025-05</span>
+                </div>
+                <div class="timeline-body">
+                  <p>
+                    Berawal dari perkenalan yang Allah takdirkan melalui seorang teman. Hingga akhirya di akhir bulan Mei 2025, kami bertemu untuk pertama kalinya. Pertemuan singkat yang ternyata menjadi langkah awal menuju perjalanan panjang yang penuh makna.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="timeline-inverted">
+              <div class="timeline-image" style="background-image: url(img/lelaki.jpg)"></div>
+              <div class="timeline-panel">
+                <div class="timeline-heading">
+                  <h3>Lamaran</h3>
+                  <span>20 Juli 2025</span>
+                </div>
+                <div class="timeline-body">
+                  <p>
+                    Dengan izin Allah dan restu keluarga, kami melangkah lebih serius. Tepat pada tanggal 20 juli 2025, kami mengikat janji dalam sebuah prosesi lamaran yang sederhana namun penuh makna dan harapan.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="timeline-image" style="background-image: url(img/lelaki.jpg)"></div>
+              <div class="timeline-panel">
+                <div class="timeline-heading">
+                  <h3>Menikah</h3>
+                  <span>26 Oktober 2025</span>
+                </div>
+                <div class="timeline-body">
+                  <p>
+                    InsyaAllah, pada tanggal 26 Oktober 2025 kami akan menyempurnakan separuh agama dalan ikatan suci pernikahan. Semoga Allah senantiasa memberkahi langkah kami, menjadikan rumah tangga kami sakinah, mawaddah, wa rahmah, dan membawa kami menuju surga-Nya bersama. Mohon doa restu dari Bapak, Ibu, serta seluruh sahabat dan kerabat agar niat baik ini diberi kelancaran dan keberkahan.
+                  </p>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- STORY END -->
+  <!-- GALERY START -->
+  <section class="galery" id="galery">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <span>Memory Kisah Kami</span>
+          <h2>Galery Foto</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi, accusantium.</p>
+        </div>
+      </div>
+
+      <div class="row row-cols-lg-4 row-cols-md-3 row-cols-sm-2 row-cols-1">
+        <div class="col mt-3">
+          <a href="https://picsum.dev/id/123/1200/768" data-toggle="lightbox" data-caption="sofwan & lia 1">
+            <img src="https://picsum.dev/id/123/300/200" alt="sofwan & lia 1" class="img-fluid w-100 rounded">
+          </a>
+        </div>
+        <div class="col mt-3">
+          <a href="https://picsum.dev/id/321/1200/768" data-toggle="lightbox" data-caption="sofwan & lia 1">
+            <img src="https://picsum.dev/id/321/300/200" alt="sofwan & lia 1" class="img-fluid w-100 rounded">
+          </a>
+        </div>
+        <div class="col mt-3">
+          <a href="https://picsum.dev/id/231/1200/768" data-toggle="lightbox" data-caption="sofwan & lia 1">
+            <img src="https://picsum.dev/id/231/300/200" alt="sofwan & lia 1" class="img-fluid w-100 rounded">
+          </a>
+        </div>
+        <div class="col mt-3">
+          <a href="https://picsum.dev/id/221/1200/768" data-toggle="lightbox" data-caption="sofwan & lia 1">
+            <img src="https://picsum.dev/id/221/300/200" alt="sofwan & lia 1" class="img-fluid w-100 rounded">
+          </a>
+        </div>
+      </div>
+  </section>
+  <!-- GALERY END -->
+  <!-- RSVP START -->
+  <section class="rsvp" id="rsvp">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <h2>Konfirmasi Kehadiran</h2>
+          <p>Isi form di bawah ini untuk melakukan konfirmasi kehadiran.</p>
+        </div>
+      </div>
+
+      <form class="row row-cols-md-auto g-3 align-items-center justify-content-center">
+        <div class="col-12">
+          <div class="mb-3">
+            <label for="nama" class="form-label">Nama</label>
+            <input type="text" class="form-control" id="nama" name="nama">
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="mb-3">
+            <label for="jumlah" class="form-label">Jumlah</label>
+            <input type="number" class="form-control" id="jumlah" name="jumlah" min="1" max="5" length="1" valeu="1">
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="mb-3">
+            <label for="status" class="form-label">Konfirmasi</label>
+            <select name="status" id="status" class="form-select">
+              <option selected>Pilih salah satu</option>
+              <option value="Hadir">Hadir</option>
+              <option value="Tidak Hadir">Tidak Hadir</option>
+            </select>
+          </div>
+        </div>
+        <div class="col-12" style="margin-top: 35px;">
+          <button class="btn btn-primary">Kirim</button>
+        </div>
+      </form>
+      <div id="disqus_thread"></div>
+<script>
+    /**
+    *  RECOMMENDED CONFIGURATION VARIABLES: EDIT AND UNCOMMENT THE SECTION BELOW TO INSERT DYNAMIC VALUES FROM YOUR PLATFORM OR CMS.
+    *  LEARN WHY DEFINING THESE VARIABLES IS IMPORTANT: https://disqus.com/admin/universalcode/#configuration-variables    */
+    /*
+    var disqus_config = function () {
+    this.page.url = PAGE_URL;  // Replace PAGE_URL with your page's canonical URL variable
+    this.page.identifier = PAGE_IDENTIFIER; // Replace PAGE_IDENTIFIER with your page's unique identifier variable
+    };
+    */
+    (function() { // DON'T EDIT BELOW THIS LINE
+    var d = document, s = d.createElement('script');
+    s.src = 'https://my-wedding-vhva03v7yo.disqus.com/embed.js';
+    s.setAttribute('data-timestamp', +new Date());
+    (d.head || d.body).appendChild(s);
+    })();
+</script>
+<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+
+    </div>
+  </section>
+
+  <section class="gifts" id="gifts">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <span>ungkapan tanda kasih</span>
+          <h2>Kirim Hadiah</h2>
+          <p>Tanpa mengirangi rasa hormat, bagi Bapak/Ibu/Saudara/i yang ingin memberikan tanda kasih untuk kami, dapat melalui:</p>
+        </div>
+      </div>
+      <div class="row justify-content-center text-center">
+        <div class="col-md-6">
+          <ul class="list-group">
+            <li class="list-group-item">
+              <div class="fw-bold">BCA</div>
+              123456789-SOFWAN
+            </li>
+            <li class="list-group-item">
+              <div class="fw-bold">BCA</div>
+              123456789-SOFWAN
+            </li>
+            <li class="list-group-item">
+              <div class="fw-bold">Saweria</div>
+              <img src="#" alt="Saweria QR" class="img-thumbnail" width="150">
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col text-center">
+          <small class="blok">&copy;: 2025 Sofwan Wedding. All Rights Reserved.</small>
+          <small class="blok">Design by <a href="https://instagram.com/riko">Riko</a></small>
+
+          <ul class="mt-3">
+            <li><a href="#"><i class="bi bi-instagram"></i></a></li>
+            <li><a href="#"><i class="bi bi-twitter"></i></a></li>
+            <li><a href="#"><i class="bi bi-facebook"></i></a></li>
+            <li><a href="#"><i class="bi bi-tiktok"></i></a></li>
+            <li><a href="#"><i class="bi bi-youtube"></i></a></li>
+            <li><a href="#"><i class="bi bi-telegram"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="audio-container">
+    <audio id="song" autoplay loop>
+      <source src="audio/song.mp3" type="audio/mp3">
+    </audio>
+
+    <div class="audio-icon-wrapper" style="display: none;"><i class="bi bi-disc"></i></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+
+  <script>
+    // This will init all countdowns with the same options, but different themes
+    simplyCountdown(".my-countdown", {
+      year: 2025, // Target year (required)
+      month: 10, // Target month [1-12] (required)
+      day: 28, // Target day [1-31] (required)
+      hours: 0, // Target hour [0-23], default: 0
+      minutes: 0, // Target minute [0-59], default: 0
+      seconds: 0, // Target second [0-59], default: 0
+      words: {
+        // Custom labels, with lambda for plurals
+        days: {
+          root: "day",
+          lambda: (root, n) => (n > 1 ? root + "s" : root),
+        },
+        hours: {
+          root: "hour",
+          lambda: (root, n) => (n > 1 ? root + "s" : root),
+        },
+        minutes: {
+          root: "minute",
+          lambda: (root, n) => (n > 1 ? root + "s" : root),
+        },
+        seconds: {
+          root: "second",
+          lambda: (root, n) => (n > 1 ? root + "s" : root),
+        },
+      },
+      refresh: 1000, // Refresh interval in ms, default: 1000
+    });
+  </script>
+  <!-- Js.Offcanvas -->
+  <script>
+    const stickyTop = document.querySelector(".sticky-top");
+    const offcanvas = document.querySelector(".offcanvas");
+    const audioIcon = document.querySelector('.audio-icon-wrapper i');
+    const song = document.querySelector('#song')
+    let isPlaying = false;
+
+    offcanvas.addEventListener("show.bs.offcanvas", function () {
+      stickyTop.style.overflow = "visible";
+    });
+
+    offcanvas.addEventListener("hidden.bs.offcanvas", function () {
+      stickyTop.style.overflow = "hidden";
+    });
+  </script>
+
+  <script>
+    const rootElement = document.querySelector(":root");
+    const audioIconWrapper =  document.querySelector('.audio-icon-wrapper')
+
+    function disableScroll() {
+      scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+      scrollLeft = window.pageXOffset || document.documentElement.scrollLeft;
+
+
+      window.onscroll = function () {
+        window.scrollTo(scrollTop, scrollLeft);
+      }
+
+      rootElement.style.scrollBehavior = 'auto';
+    }
+
+    function enableScroll() {
+      window.onscroll = function () { }
+      rootElement.style.scrollBehavior = 'smooth';
+      // localStorage.setItem('opened', 'true')
+      playAudio();
+    }
+
+    function playAudio(){
+      song.volume = 1;
+      audioIconWrapper.style.display = 'flex';
+      song.play();
+      isPlaying = true;
+    }
+
+    audioIconWrapper.onclick = function () {
+      if(isPlaying){
+        song.pause();
+        audioIcon.classList.remove('bi-disc')
+        audioIcon.classList.add('bi-pause-circle')
+      }else{
+        song.play();
+        audioIcon.classList.add('bi-disc')
+        audioIcon.classList.remove('bi-pause-circle')
+      }
+  
+      isPlaying = !isPlaying;
+    }
+
+
+    // if (!localStorage.getItem('opened')) {
+    //   disableScroll();
+    // }
+    disableScroll();
+  </script>
+
+
+
+  <!-- Js.Offcanvas -->
+  <script src="https://cdn.jsdelivr.net/npm/bs5-lightbox@1.8.5/dist/index.bundle.min.js"></script>
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const nama = urlParams.get('n') || '';
+    const pronoun = urlParams.get('p') || 'Bapak / Ibu / Saudara / (i)';
+    const namaContainer = document.querySelector('.hero h4 span');
+    namaContainer.innerText = `${pronoun} ${nama},`.replace (/ ,$/, ',');
+
+    document.querySelector('#nama').value = nama;
+  </script>
+</body>
+
+</html>
