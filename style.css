@@ -250,7 +250,8 @@ body {
 .story p,
 .galery p,
 .rsvp p,
-.gifts p{
+.gifts p,
+footer p{
     font-size: 1rem;
     font-weight: 300;
 }
@@ -421,6 +422,10 @@ footer li{
     align-content: center;
     line-height: 0;
 
+}
+
+footer p{
+    margin-top: 1rem;
 }
 
 @keyframes rotating {
